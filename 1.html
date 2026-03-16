@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ветеринарная клиника «Забота»</title>
+  <link rel="stylesheet" href="1.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Ветеринарная клиника «Забота»</h1>
+      <nav class="nav">
+        <a href="#home">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#about">О нас</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div>
+        <h2>Профессиональный уход за вашими питомцами</h2>
+        <p>Диагностика, прививки, стерилизация, экстренная помощь и советы по уходу.</p>
+        <a class="btn" href="#contact">Записаться на приём</a>
+      </div>
+      <div class="hero-img" aria-hidden="true"></div>
+    </section>
+
+    <section id="services" class="container services">
+      <h3>Наши услуги</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Общий приём</h4>
+          <p>Осмотр, консультация, план лечения.</p>
+        </article>
+        <article class="card">
+          <h4>Хирургия</h4>
+          <p>Стерилизация, удаление новообразований, операции любой сложности.</p>
+        </article>
+        <article class="card">
+          <h4>Вакцинация</h4>
+          <p>Профилактические прививки и формирование графика.</p>
+        </article>
+      </div>
+      <div class="faq">
+        <h4>Часто задаваемые вопросы</h4>
+        <button class="accordion">Сколько длится приём?</button>
+        <div class="panel">Обычно 20–40 минут, зависит от процедуры.</div>
+
+        <button class="accordion">Нужна ли предварительная запись?</button>
+        <div class="panel">Рекомендуем записываться — особенно для операций и прививок.</div>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h3>О клинике</h3>
+      <p>Команда сертифицированных ветеринаров с опытом работы более 10 лет. Современное оборудование и индивидуальный подход к каждому животному.</p>
+      <ul>
+        <li>Врачи-онкологи, хирурги, терапевты</li>
+        <li>Диагностика (УЗИ, рентген, лаборатория)</li>
+        <li>Экстренная помощь 24/7 (по телефону)</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Контакты и запись</h3>
+      <p>Телефон: <a href="tel:+71234567890">+7 (123) 456-78-90</a></p>
+      <p>Адрес: г. ВашГород, ул. Примерная, 10</p>
+
+      <form id="appointment" novalidate>
+        <label>Имя
+          <input type="text" name="name" required />
+        </label>
+        <label>Телефон
+          <input type="tel" name="phone" required />
+        </label>
+        <label>Услуга
+          <select name="service">
+            <option>Общий приём</option>
+            <option>Хирургия</option>
+            <option>Вакцинация</option>
+          </select>
+        </label>
+        <label>Комментарий
+          <textarea name="message" rows="3"></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn">Отправить заявку</button>
+        </div>
+        <p id="formResult" class="hidden" role="status"></p>
+      </form>
+
+      <div class="map-placeholder" aria-hidden="true">Карта (вставьте iframe Google Maps по желанию)</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2026 Ветеринарная клиника «Забота» — все права защищены</small>
+      <div class="socials">
+        <a href="mailto:info@vetcare.example">info@vetcare.example</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="1.js"></script>
+</body>
+</html>

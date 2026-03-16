@@ -1,0 +1,41 @@
+:root{
+  --accent:#2a9d8f;
+  --bg:#f6f6f6;
+  --text:#222;
+  --card:#fff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:Inter, system-ui, -apple-system, "Helvetica Neue", Arial;
+  color:var(--text);background:var(--bg);line-height:1.4;
+}
+.container{max-width:1000px;margin:0 auto;padding:20px}
+.site-header{background:var(--card);border-bottom:1px solid #e6e6e6}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.brand{margin:10px 0;font-size:1.2rem}
+.nav a{margin-left:12px;color:var(--text);text-decoration:none}
+.hero{display:flex;gap:20px;align-items:center;padding:40px 20px}
+.hero-img{flex:1;height:160px;background:linear-gradient(135deg,#cfeadf,#e7f7f3);border-radius:8px}
+.hero h2{margin:0 0 10px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:6px;text-decoration:none}
+.services{padding:30px 20px}
+.cards{display:flex;gap:16px;flex-wrap:wrap}
+.card{background:var(--card);padding:16px;border-radius:8px;flex:1;min-width:220px;box-shadow:0 1px 4px rgba(0,0,0,0.05)}
+.faq{margin-top:16px}
+.accordion{width:100%;text-align:left;padding:10px;border:1px solid #e6e6e6;background:#fff;border-radius:6px;cursor:pointer;margin-top:8px}
+.panel{padding:10px 12px;display:none;background:#fafafa;border-left:3px solid var(--accent);border-radius:0 6px 6px 6px}
+.about{padding:20px}
+.contact{padding:20px 0}
+form label{display:block;margin-bottom:10px;font-size:0.95rem}
+input,textarea,select{width:100%;padding:8px;border:1px solid #ddd;border-radius:6px;background:#fff}
+.form-actions{margin-top:10px}
+.hidden{display:none}
+.site-footer{background:#fff;border-top:1px solid #eaeaea;padding:12px 0;margin-top:20px;text-align:center}
+.map-placeholder{height:140px;background:#eaeaea;border-radius:8px;margin-top:12px;display:flex;align-items:center;justify-content:center;color:#666}
+
+/* responsive */
+@media(max-width:700px){
+  .hero{flex-direction:column}
+  .site-header .container{flex-direction:column;align-items:flex-start}
+  .nav{margin-top:8px}
+}
